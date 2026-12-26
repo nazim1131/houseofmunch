@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "House of Munch Owner",
+    "slug": "house-of-munch-owner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "houseofmunchowner",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FDF8F1",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "in.houseofmunch.owner",
+      "versionCode": 1,
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#BE1512"
+      },
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-font",
+      "./plugins/withAndroidSecurityHardening",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#BE1512",
+          "sounds": [
+            "./assets/sounds/notificationtone.mp3"
+          ]
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#BE1512"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false,
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "8b80d1ab-c176-4ba2-982f-53d44e72df97"
+      }
+    }
+  }
+}
